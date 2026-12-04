@@ -3,33 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio - Victoria Mezcua Marina</title>
+    <title>Victoria Mezcua Marina - Portfolio W3Schools</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <h1 id="titulo-principal">Victoria Mezcua Marina</h1>
-        <p>Portfolio personal y Diario de Investigación - 1º Bachillerato A - I.E.S. Pablo Gargallo</p>
+        <h1>Victoria Mezcua Marina</h1>
+        <p>1º Bachillerato A - I.E.S. Pablo Gargallo</p>
     </header>
 
     <nav>
-        <a href="#sobre-mi">Sobre mí</a> |
-        <a href="#investigacion-html">HTML</a> |
-        <a href="#flexbox-css">Flexbox</a> |
+        <a href="#listas-tabla">Listas y Tabla</a> |
+        <a href="#enlaces-imagen">Enlace e Imagen</a> |
+        <a href="#flexbox">Flexbox</a> |
         <a href="#formulario">Formulario</a> |
-        <a href="#interactivo">JavaScript</a>
+        <a href="#js">JavaScript</a>
     </nav>
 
     <main>
-        <section id="sobre-mi" class="tarjeta">
-            <h2>Sobre mí</h2>
-            <p>Soy Victoria Mezcua Marina, estudiante de 1º de Bachillerato A en el I.E.S. Pablo Gargallo. Aquí reúno la estructura de mi página personal y los elementos investigados en W3Schools.</p>
-            <p>Enlace de referencia: <a href="https://www.w3schools.com" target="_blank" title="Go to W3Schools">Visitar W3Schools</a></p>
-            <img src="https://www.w3schools.com/html/pic_trulli.jpg" alt="Ejemplo de imagen en HTML desde W3Schools" class="img-ejemplo">
-        </section>
-
-        <section id="investigacion-html" class="tarjeta">
-            <h2>Listas y Tabla (Investigación HTML)</h2>
+        <section id="listas-tabla" class="tarjeta">
+            <h2>Listas y Tabla</h2>
 
             <h3>Lista ordenada (&lt;ol&gt;)</h3>
             <ol>
@@ -45,12 +38,12 @@
                 <li>Milk</li>
             </ul>
 
-            <h3>Tabla de investigación (&lt;table&gt;)</h3>
+            <h3>Tabla</h3>
             <table>
                 <tr>
                     <th>Victoria</th>
                     <th>Elementos químicos</th>
-                    <th>Números</th>
+                    <th>Numeros</th>
                 </tr>
                 <tr>
                     <td>Mezcua</td>
@@ -65,8 +58,14 @@
             </table>
         </section>
 
-        <section id="flexbox-css" class="tarjeta">
-            <h2>Contenedor Flex (CSS Flexbox)</h2>
+        <section id="enlaces-imagen" class="tarjeta">
+            <h2>Hipervínculo e Imagen</h2>
+            <p><a href="https://www.w3schools.com" target="_blank" title="Go to W3Schools">Visit W3Schools</a></p>
+            <img src="https://www.w3schools.com/html/pic_trulli.jpg" alt="Ejemplo de imagen HTML" class="img-ejemplo">
+        </section>
+
+        <section id="flexbox" class="tarjeta">
+            <h2>CSS Flexbox</h2>
             <div class="container">
                 <div>Victoria</div>
                 <div>Mezcua</div>
@@ -77,7 +76,7 @@
         </section>
 
         <section id="formulario" class="tarjeta">
-            <h2>Formulario de contacto</h2>
+            <h2>HTML Forms</h2>
             <form action="/action_page.php">
                 <label for="fname">Nombre completo:</label><br>
                 <input type="text" id="fname" name="fname" value="Victoria Mezcua Marina"><br>
@@ -85,19 +84,19 @@
                 <label for="lname">Curso y clase:</label><br>
                 <input type="text" id="lname" name="lname" value="1º Bachillerato A"><br><br>
 
-                <input type="submit" value="Enviar">
+                <input type="submit" value="Submit">
             </form>
         </section>
 
-        <section id="interactivo" class="tarjeta">
+        <section id="js" class="tarjeta">
             <h2>JavaScript por Victoria Mezcua Marina</h2>
-            <button type="button" onclick="mostrarFechaHora()">Click para saber la hora y el día</button>
+            <button type="button" onclick="mostrarFechaHora()">Click para saber la hora y el dia.</button>
             <p id="demo"></p>
         </section>
     </main>
 
     <footer>
-        <p>Creado por Victoria Mezcua Marina - 1º Bachillerato A - I.E.S. Pablo Gargallo</p>
+        <p>Victoria Mezcua Marina - 1º Bachillerato A - I.E.S. Pablo Gargallo</p>
     </footer>
 
     <script src="script.js"></script>
