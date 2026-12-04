@@ -3,48 +3,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cuidaris S.L.</title>
+    <title>Portfolio - Victoria Mezcua Marina</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <h1>Cuidaris S.L.</h1>
-        <p>Cuidamos de ti</p>
+        <h1 id="titulo-principal">Victoria Mezcua Marina</h1>
+        <p>Portfolio personal y Diario de Investigación - 1º Bachillerato A - I.E.S. Pablo Gargallo</p>
     </header>
 
     <nav>
-        <a href="#inicio">Inicio</a> | 
-        <a href="#servicios">Servicios</a> | 
-        <a href="#nosotros">Sobre nosotros</a> | 
-        <a href="#contacto">Contacto</a>
+        <a href="#sobre-mi">Sobre mí</a> |
+        <a href="#investigacion-html">HTML</a> |
+        <a href="#flexbox-css">Flexbox</a> |
+        <a href="#formulario">Formulario</a> |
+        <a href="#interactivo">JavaScript</a>
     </nav>
 
     <main>
-        <section id="inicio" class="tarjeta">
-            <h2>Inicio</h2>
-            <p>En Cuidaris, ofrecemos atención personalizada para mejorar la calidad de vida de nuestros mayores en su hogar.</p>
+        <section id="sobre-mi" class="tarjeta">
+            <h2>Sobre mí</h2>
+            <p>Soy Victoria Mezcua Marina, estudiante de 1º de Bachillerato A en el I.E.S. Pablo Gargallo. Aquí reúno la estructura de mi página personal y los elementos investigados en W3Schools.</p>
+            <p>Enlace de referencia: <a href="https://www.w3schools.com" target="_blank" title="Go to W3Schools">Visitar W3Schools</a></p>
+            <img src="https://www.w3schools.com/html/pic_trulli.jpg" alt="Ejemplo de imagen en HTML desde W3Schools" class="img-ejemplo">
         </section>
 
-        <section id="servicios" class="tarjeta">
-            <h2>Nuestros Servicios</h2>
+        <section id="investigacion-html" class="tarjeta">
+            <h2>Listas y Tabla (Investigación HTML)</h2>
+
+            <h3>Lista ordenada (&lt;ol&gt;)</h3>
+            <ol>
+                <li>Coffee</li>
+                <li>Tea</li>
+                <li>Milk</li>
+            </ol>
+
+            <h3>Lista desordenada (&lt;ul&gt;)</h3>
             <ul>
-                <li><strong>Actividades Estimulantes:</strong> Estimulación cognitiva y compañía activa.</li>
-                <li><strong>Apoyo Residencial:</strong> Asistencia y acompañamiento especializado.</li>
-                <li><strong>Acompañamiento Diario:</strong> Ayuda en gestiones, paseos y rutinas diarias.</li>
+                <li>Coffee</li>
+                <li>Tea</li>
+                <li>Milk</li>
             </ul>
+
+            <h3>Tabla de investigación (&lt;table&gt;)</h3>
+            <table>
+                <tr>
+                    <th>Victoria</th>
+                    <th>Elementos químicos</th>
+                    <th>Números</th>
+                </tr>
+                <tr>
+                    <td>Mezcua</td>
+                    <td>Sodio</td>
+                    <td>Uno</td>
+                </tr>
+                <tr>
+                    <td>Marina</td>
+                    <td>Potasio</td>
+                    <td>Dos</td>
+                </tr>
+            </table>
         </section>
 
-        <section id="nosotros" class="tarjeta">
-            <h2>Sobre nosotros</h2>
-            <p>Cuidaris S.L. es una empresa innovadora dedicada al bienestar de las personas mayores, colaborando con universidades para ofrecer prácticas a estudiantes del sector sociosanitario.</p>
+        <section id="flexbox-css" class="tarjeta">
+            <h2>Contenedor Flex (CSS Flexbox)</h2>
+            <div class="container">
+                <div>Victoria</div>
+                <div>Mezcua</div>
+                <div>Marina</div>
+                <div>1º</div>
+                <div>A</div>
+            </div>
         </section>
 
-        <section id="contacto" class="tarjeta">
-            <h2>Contacto</h2>
-            <p><strong>Dirección:</strong> Calle Mayor, 24, 50001 Zaragoza, España</p>
-            <p><strong>Email:</strong> info@cuidaris-sl.com</p>
-            <button onclick="cambiarMensaje()">Contáctanos</button>
-            <p id="mensaje-interactivo"></p>
+        <section id="formulario" class="tarjeta">
+            <h2>Formulario de contacto</h2>
+            <form action="/action_page.php">
+                <label for="fname">Nombre completo:</label><br>
+                <input type="text" id="fname" name="fname" value="Victoria Mezcua Marina"><br>
+
+                <label for="lname">Curso y clase:</label><br>
+                <input type="text" id="lname" name="lname" value="1º Bachillerato A"><br><br>
+
+                <input type="submit" value="Enviar">
+            </form>
+        </section>
+
+        <section id="interactivo" class="tarjeta">
+            <h2>JavaScript por Victoria Mezcua Marina</h2>
+            <button type="button" onclick="mostrarFechaHora()">Click para saber la hora y el día</button>
+            <p id="demo"></p>
         </section>
     </main>
 
