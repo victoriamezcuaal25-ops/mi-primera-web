@@ -1,6 +1,6 @@
-function cambiarMensaje() {
-    const mensaje = document.getElementById("mensaje-interactivo");
-    mensaje.innerText = "¡Gracias por contactar con Cuidaris! Te responderemos muy pronto en info@cuidaris-sl.com";
-    mensaje.style.color = "#004d40";
-    mensaje.style.fontWeight = "bold";
+function mostrarFechaHora() {
+    const elementoDemo = document.getElementById("demo");
+    elementoDemo.innerHTML = Date();
+    elementoDemo.style.fontWeight = "bold";
+    elementoDemo.style.color = "#2c3e50";
 }
