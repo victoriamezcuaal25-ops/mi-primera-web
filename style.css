@@ -20,9 +20,9 @@ header h1 {
     transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
-header h1:hover {
+p:hover, h1:hover, a:hover {
     background-color: red;
-    transform: scale(1.02);
+    color: #ffffff;
 }
 
 nav {
@@ -38,15 +38,6 @@ nav a {
     border-radius: 5px;
 }
 
-nav a:hover {
-    background-color: red;
-    color: #ffffff;
-}
-
-p:hover, h2:hover, h3:hover {
-    background-color: #ffe6eb;
-}
-
 .tarjeta {
     background-color: #ffffff;
     border: 1px solid #cccccc;
@@ -56,12 +47,6 @@ p:hover, h2:hover, h3:hover {
     max-width: 700px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
     text-align: left;
-}
-
-.tarjeta h2 {
-    color: #2c3e50;
-    border-bottom: 2px solid #f4f4f4;
-    padding-bottom: 6px;
 }
 
 .container {
